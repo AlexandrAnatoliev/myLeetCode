@@ -3,6 +3,14 @@ using namespace std;
 class Solution {
   public:
     int lengthOfLastWord(string s) {
-      return 0;
+      int cnt = 0;
+      int size = s.size();
+      for (int i = size; i >= 0; i--) {
+        if (s[i] == ' ' && cnt != 0) {
+          return cnt;
+        }
+        cnt++;
+      }
+      return cnt;
     }
 };

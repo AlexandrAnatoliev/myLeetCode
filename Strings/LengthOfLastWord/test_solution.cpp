@@ -12,3 +12,11 @@ TEST(SolutionTest, example1) {
   EXPECT_EQ(output, expectOutput);
 }
 
+TEST(SolutionTest, test1) {
+  Solution solution;
+  string s = "d"; 
+  int expectOutput  = 1; 
+
+  int output = solution.lengthOfLastWord(s);
+  EXPECT_EQ(output, expectOutput);
+}
