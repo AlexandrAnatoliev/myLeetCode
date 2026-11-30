@@ -16,4 +16,5 @@ Strings/ValidPalindrome/test_solution
 Strings/ValidAnagram/test_solution
 Strings/ReverseString/test_solution
 Strings/ZigzagConversion/test_solution
-LinkedLists/Middle of the linked list/test_solution
+LinkedLists/MiddleOfTheLinkedList/test_solution
+Strings/LengthOfLastWord/test_solution

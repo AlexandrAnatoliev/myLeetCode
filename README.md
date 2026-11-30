@@ -47,7 +47,7 @@ composer dump-autoload
 * [Valid anagram](Strings/ValidAnagram/README.md)
 * [Reverse string](Strings/ReverseString/README.md)
 * [Zigzag conversion](Strings/ZigzagConversion/README.md)
-* Length of last word
+* [Length of last word](Strings/LengthOfLastWord/README.md)
 
 ### Связные списки
 * [Middle of the linked list](LinkedLists/Middle of the linked list/README.md)
