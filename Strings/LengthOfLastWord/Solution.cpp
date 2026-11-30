@@ -5,7 +5,7 @@ class Solution {
     int lengthOfLastWord(string s) {
       int cnt = 0;
       int size = s.size();
-      for (int i = size; i >= 0; i--) {
+      for (int i = size; i > 0; i--) {
         if (s[i] == ' ' && cnt != 0) {
           return cnt;
         }
