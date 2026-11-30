@@ -29,3 +29,12 @@ TEST(SolutionTest, test2) {
   int output = solution.lengthOfLastWord(s);
   EXPECT_EQ(output, expectOutput);
 }
+
+TEST(SolutionTest, test3) {
+  Solution solution;
+  string s = " World"; 
+  int expectOutput  = 5; 
+
+  int output = solution.lengthOfLastWord(s);
+  EXPECT_EQ(output, expectOutput);
+}
