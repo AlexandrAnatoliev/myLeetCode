@@ -1,0 +1,14 @@
+#include <gtest/gtest.h>
+#include <string>
+#include "Solution.cpp"
+using namespace std;
+
+TEST(SolutionTest, example1) {
+  Solution solution;
+  string s = "Hello World"; 
+  int expectOutput  = 5; 
+
+  int output = solution.lengthOfLastWord(s);
+  EXPECT_EQ(output, expectOutput);
+}
+
