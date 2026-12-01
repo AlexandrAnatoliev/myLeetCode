@@ -56,3 +56,12 @@ TEST(SolutionTest, example2) {
   int output = solution.lengthOfLastWord(s);
   EXPECT_EQ(output, expectOutput);
 }
+
+TEST(SolutionTest, example3) {
+  Solution solution;
+  string s = "luffy is still joyboy"; 
+  int expectOutput  = 6; 
+
+  int output = solution.lengthOfLastWord(s);
+  EXPECT_EQ(output, expectOutput);
+}
