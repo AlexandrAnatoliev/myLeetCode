@@ -47,3 +47,12 @@ TEST(SolutionTest, test4) {
   int output = solution.lengthOfLastWord(s);
   EXPECT_EQ(output, expectOutput);
 }
+
+TEST(SolutionTest, example2) {
+  Solution solution;
+  string s = "   fly me   to   the moon"; 
+  int expectOutput  = 4; 
+
+  int output = solution.lengthOfLastWord(s);
+  EXPECT_EQ(output, expectOutput);
+}
