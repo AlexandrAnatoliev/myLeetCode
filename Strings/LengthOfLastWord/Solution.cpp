@@ -9,7 +9,9 @@ class Solution {
         if (s[i] == ' ' && cnt != 0) {
           return cnt;
         }
-        cnt++;
+        if (s[i] != ' ') {
+          cnt++;
+        }
       }
       return cnt;
     }
