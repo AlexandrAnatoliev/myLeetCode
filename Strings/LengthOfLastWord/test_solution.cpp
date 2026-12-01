@@ -50,7 +50,7 @@ TEST(SolutionTest, test4) {
 
 TEST(SolutionTest, example2) {
   Solution solution;
-  string s = "   fly me   to   the moon"; 
+  string s = "   fly me   to   the moon "; 
   int expectOutput  = 4; 
 
   int output = solution.lengthOfLastWord(s);
